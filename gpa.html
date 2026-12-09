@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPA Calculator – UniMate</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Header and navigation (shared on every page) -->
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">UniMate</a>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="schedule.html">Schedule</a><a href="exams.html">Exams</a><a href="tasks.html">Tasks</a><a href="todo.html">To-Do</a><a href="gpa.html" class="active" aria-current="page">GPA</a><a href="reminders.html">Reminders</a><a href="study-tracker.html">Study Tracker</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="page-head"><h1>GPA calculator</h1><p>Enter credit hours and grades to see your GPA.</p></section>
+<div class="grid two">
+<section class="card"><h2>Your courses</h2>
+<form action="#"><table class="table"><thead><tr><th>Course</th><th>Credit hours</th><th>Grade</th></tr></thead><tbody><tr><td><input type="text" value="Data Structures" aria-label="Course name"></td><td><input type="number" value="3" aria-label="Credit hours"></td><td><select aria-label="Grade"><option>A+</option><option selected>A</option><option>A-</option><option>B+</option><option>B</option><option>B-</option><option>C+</option><option>C</option><option>D</option><option>F</option></select></td></tr><tr><td><input type="text" value="Calculus II" aria-label="Course name"></td><td><input type="number" value="3" aria-label="Credit hours"></td><td><select aria-label="Grade"><option>A+</option><option>A</option><option>A-</option><option selected>B+</option><option>B</option><option>B-</option><option>C+</option><option>C</option><option>D</option><option>F</option></select></td></tr><tr><td><input type="text" value="Databases" aria-label="Course name"></td><td><input type="number" value="3" aria-label="Credit hours"></td><td><select aria-label="Grade"><option>A+</option><option>A</option><option selected>A-</option><option>B+</option><option>B</option><option>B-</option><option>C+</option><option>C</option><option>D</option><option>F</option></select></td></tr><tr><td><input type="text" value="English Communication" aria-label="Course name"></td><td><input type="number" value="2" aria-label="Credit hours"></td><td><select aria-label="Grade"><option>A+</option><option selected>A</option><option>A-</option><option>B+</option><option>B</option><option>B-</option><option>C+</option><option>C</option><option>D</option><option>F</option></select></td></tr></tbody></table><button class="btn" type="button">Calculate GPA</button></form></section>
+<section class="card result"><h2>Result</h2><p class="big">3.73</p><p class="muted">Example GPA out of 4.0</p>
+<p class="formula">GPA = Σ(grade points × credit hours) ÷ Σ(credit hours)</p>
+<p class="muted">(4.0×3 + 3.3×3 + 3.7×3 + 4.0×2) ÷ 11 = 41.0 ÷ 11</p></section></div>
+<section class="card narrow"><h2>Grade-point scale</h2><table class="table"><thead><tr><th>Grade</th><th>Points</th></tr></thead><tbody><tr><td>A+</td><td>4.0</td></tr><tr><td>A</td><td>4.0</td></tr><tr><td>A-</td><td>3.7</td></tr><tr><td>B+</td><td>3.3</td></tr><tr><td>B</td><td>3.0</td></tr><tr><td>B-</td><td>2.7</td></tr><tr><td>C+</td><td>2.3</td></tr><tr><td>C</td><td>2.0</td></tr><tr><td>D</td><td>1.0</td></tr><tr><td>F</td><td>0.0</td></tr></tbody></table></section>
+<!-- Footer (shared on every page) -->
+<footer class="site-footer"><div class="wrap">The Smart Assistant for University Life.</div></footer>
+</body>
+</html>

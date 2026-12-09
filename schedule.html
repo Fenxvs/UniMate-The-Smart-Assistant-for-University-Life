@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schedule – UniMate</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Header and navigation (shared on every page) -->
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">UniMate</a>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="schedule.html" class="active" aria-current="page">Schedule</a><a href="exams.html">Exams</a><a href="tasks.html">Tasks</a><a href="todo.html">To-Do</a><a href="gpa.html">GPA</a><a href="reminders.html">Reminders</a><a href="study-tracker.html">Study Tracker</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="page-head"><h1>Lecture schedule</h1><p>Your weekly timetable, Sunday to Thursday.</p></section>
+<div class="scroll"><table class="table"><caption class="sr">Weekly lecture timetable</caption><thead><tr><th scope="col">Time</th><th scope="col">Sunday</th><th scope="col">Monday</th><th scope="col">Tuesday</th><th scope="col">Wednesday</th><th scope="col">Thursday</th></tr></thead><tbody><tr><th scope="row">09:00 – 10:30</th><td><strong>Data Structures</strong><br>Room 101<br><span class="muted">Dr. Hassan</span></td><td><strong>Calculus II</strong><br>Hall C<br><span class="muted">Dr. Karim</span></td><td></td><td><strong>English Communication</strong><br>Room 204<br><span class="muted">Ms. Laila</span></td><td></td></tr><tr><th scope="row">10:30 – 12:00</th><td><strong>Databases</strong><br>Lab 3<br><span class="muted">Dr. Mona</span></td><td></td><td><strong>Databases</strong><br>Room 105<br><span class="muted">Dr. Mona</span></td><td></td><td><strong>Data Structures</strong><br>Room 101<br><span class="muted">Dr. Hassan</span></td></tr><tr><th scope="row">12:00 – 13:30</th><td></td><td><strong>Data Structures</strong><br>Lab 1<br><span class="muted">Eng. Omar</span></td><td></td><td><strong>Databases</strong><br>Lab 3<br><span class="muted">Eng. Salma</span></td><td></td></tr><tr><th scope="row">13:30 – 15:00</th><td><strong>English Communication</strong><br>Room 204<br><span class="muted">Ms. Laila</span></td><td></td><td><strong>Calculus II</strong><br>Hall C<br><span class="muted">Dr. Karim</span></td><td></td><td></td></tr></tbody></table></div>
+<section class="card"><h2>Add a lecture</h2>
+<form class="form" action="#">
+<div class="form-group"><label for="course">Course name</label><input type="text" id="course" name="course" placeholder="e.g. Databases"></div><div class="form-group"><label for="day">Day</label><select id="day" name="day"><option>Sunday</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option></select></div><div class="form-group"><label for="start">Start time</label><input type="time" id="start" name="start" placeholder=""></div><div class="form-group"><label for="end">End time</label><input type="time" id="end" name="end" placeholder=""></div><div class="form-group"><label for="room">Room</label><input type="text" id="room" name="room" placeholder="e.g. Lab 3"></div>
+<button class="btn" type="button">Add lecture</button></form></section>
+</main>
+<!-- Footer (shared on every page) -->
+<footer class="site-footer"><div class="wrap">The Smart Assistant for University Life.</div></footer>
+</body>
+</html>

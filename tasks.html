@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tasks – UniMate</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Header and navigation (shared on every page) -->
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">UniMate</a>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="schedule.html">Schedule</a><a href="exams.html">Exams</a><a href="tasks.html" class="active" aria-current="page">Tasks</a><a href="todo.html">To-Do</a><a href="gpa.html">GPA</a><a href="reminders.html">Reminders</a><a href="study-tracker.html">Study Tracker</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="page-head"><h1>Assignments & tasks</h1><p>Add work, set a priority, and tick it off when it is done.</p></section>
+<section class="card"><h2>Add a task</h2>
+<form class="form" action="#">
+<div class="form-group"><label for="title">Task title</label><input type="text" id="title" name="title" placeholder="e.g. Binary tree assignment"></div><div class="form-group"><label for="course">Course</label><input type="text" id="course" name="course" placeholder="e.g. Data Structures"></div><div class="form-group"><label for="due">Due date</label><input type="date" id="due" name="due" placeholder=""></div><div class="form-group"><label for="prio">Priority</label><select id="prio" name="prio"><option>High</option><option>Medium</option><option>Low</option></select></div>
+<button class="btn" type="button">Add task</button></form></section>
+<div class="grid g3"><section class="card"><h2><span class="badge high">High</span> priority</h2><ul class="list todo"><li><input type="checkbox" id="t1"><label for="t1"><strong>Binary tree assignment</strong> <span class="muted">Data Structures · due 1 Dec</span></label><span class="status">Pending</span></li><li><input type="checkbox" id="t2"><label for="t2"><strong>ER diagram project</strong> <span class="muted">Databases · due 3 Dec</span></label><span class="status">Pending</span></li></ul></section><section class="card"><h2><span class="badge medium">Medium</span> priority</h2><ul class="list todo"><li><input type="checkbox" id="t3"><label for="t3"><strong>Integration problem set</strong> <span class="muted">Calculus II · due 6 Dec</span></label><span class="status">Pending</span></li></ul></section><section class="card"><h2><span class="badge low">Low</span> priority</h2><ul class="list todo"><li><input type="checkbox" id="t4"><label for="t4"><strong>Essay draft</strong> <span class="muted">English Communication · due 10 Dec</span></label><span class="status">Pending</span></li></ul></section></div>
+</main>
+<!-- Footer (shared on every page) -->
+<footer class="site-footer"><div class="wrap">The Smart Assistant for University Life.</div></footer>
+</body>
+</html>

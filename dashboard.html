@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard – UniMate</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Header and navigation (shared on every page) -->
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">UniMate</a>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="dashboard.html" class="active" aria-current="page">Dashboard</a><a href="schedule.html">Schedule</a><a href="exams.html">Exams</a><a href="tasks.html">Tasks</a><a href="todo.html">To-Do</a><a href="gpa.html">GPA</a><a href="reminders.html">Reminders</a><a href="study-tracker.html">Study Tracker</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="page-head"><h1>Good morning, Sara</h1><p>Sunday, 29 November 2026</p></section>
+<div class="grid dash">
+  <section class="card span2"><h2>Tasks by priority</h2><p class="caption">Ordered High → Medium → Low, so you know what to do first.</p><ul class="list"><li><span class="badge high">High</span> <strong>Binary tree assignment</strong><span class="muted"> Data Structures · due 1 Dec</span></li><li><span class="badge high">High</span> <strong>ER diagram project</strong><span class="muted"> Databases · due 3 Dec</span></li><li><span class="badge medium">Medium</span> <strong>Integration problem set</strong><span class="muted"> Calculus II · due 6 Dec</span></li><li><span class="badge low">Low</span> <strong>Essay draft</strong><span class="muted"> English Communication · due 10 Dec</span></li></ul></section>
+  <section class="card"><h2>Today's lectures</h2><ul class="list"><li><strong>09:00</strong> Data Structures<span class="muted"> Room 101</span></li><li><strong>10:30</strong> Databases<span class="muted"> Lab 3</span></li><li><strong>13:30</strong> English Communication<span class="muted"> Room 204</span></li></ul></section>
+  <section class="card"><h2>Upcoming exams</h2><ul class="list"><li><strong>Data Structures</strong><span class="muted"> 20 Dec 2026</span><span class="chip">21 days left</span></li><li><strong>Calculus II</strong><span class="muted"> 23 Dec 2026</span><span class="chip">24 days left</span></li><li><strong>Databases</strong><span class="muted"> 27 Dec 2026</span><span class="chip">28 days left</span></li><li><strong>English Communication</strong><span class="muted"> 3 Jan 2027</span><span class="chip">35 days left</span></li></ul></section>
+  <section class="card"><h2>Today's to-do</h2><ul class="list todo"><li><input type="checkbox" id="d1" checked><label for="d1">Review tree traversal notes</label></li><li><input type="checkbox" id="d2"><label for="d2">Start ER diagram</label></li><li><input type="checkbox" id="d3"><label for="d3">Email English instructor</label></li><li><input type="checkbox" id="d4"><label for="d4">Solve 5 integration problems</label></li></ul></section>
+  <section class="card"><h2>Upcoming reminders</h2><ul class="list"><li><strong>Data Structures lecture</strong><span class="muted"> Today 09:00</span><span class="tag lecture">Lecture</span></li><li><strong>Binary tree assignment due</strong><span class="muted"> 1 Dec, 23:59</span><span class="tag task">Task</span></li><li><strong>Data Structures exam</strong><span class="muted"> 20 Dec, 09:00</span><span class="tag exam">Exam</span></li></ul></section>
+  <section class="card"><h2>Study progress</h2><p>12 of 21 lectures studied · 9 remaining</p><div class="progress" role="progressbar" aria-valuenow="57" aria-valuemin="0" aria-valuemax="100" aria-label="Overall study progress"><span style="width:57%"></span></div><p class="muted">57% complete</p><a href="study-tracker.html">Open Study Tracker</a></section>
+  <section class="card gpa-card"><h2>Current GPA</h2><p class="big">3.73</p><p class="muted">Out of 4.0 · 11 credit hours</p><a href="gpa.html">Open GPA Calculator</a></section>
+</div>
+</main>
+<!-- Footer (shared on every page) -->
+<footer class="site-footer"><div class="wrap">The Smart Assistant for University Life.</div></footer>
+</body>
+</html>

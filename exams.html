@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exams – UniMate</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Header and navigation (shared on every page) -->
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">UniMate</a>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="schedule.html">Schedule</a><a href="exams.html" class="active" aria-current="page">Exams</a><a href="tasks.html">Tasks</a><a href="todo.html">To-Do</a><a href="gpa.html">GPA</a><a href="reminders.html">Reminders</a><a href="study-tracker.html">Study Tracker</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="page-head"><h1>Exam planner</h1><p>Know every exam date and how much time you have left.</p></section>
+<div class="scroll"><table class="table"><thead><tr><th>Course</th><th>Date</th><th>Time</th><th>Location</th><th>Time remaining</th></tr></thead><tbody><tr><td>Data Structures</td><td>20 Dec 2026</td><td>09:00</td><td>Hall A</td><td><span class="chip">21 days left</span></td></tr><tr><td>Calculus II</td><td>23 Dec 2026</td><td>11:00</td><td>Hall C</td><td><span class="chip">24 days left</span></td></tr><tr><td>Databases</td><td>27 Dec 2026</td><td>09:00</td><td>Lab 3</td><td><span class="chip">28 days left</span></td></tr><tr><td>English Communication</td><td>3 Jan 2027</td><td>10:00</td><td>Room 204</td><td><span class="chip">35 days left</span></td></tr></tbody></table></div>
+<section class="card"><h2>Add an exam</h2>
+<form class="form" action="#">
+<div class="form-group"><label for="course">Course name</label><input type="text" id="course" name="course" placeholder="e.g. Calculus II"></div><div class="form-group"><label for="date">Date</label><input type="date" id="date" name="date" placeholder=""></div><div class="form-group"><label for="time">Time</label><input type="time" id="time" name="time" placeholder=""></div><div class="form-group"><label for="loc">Location</label><input type="text" id="loc" name="loc" placeholder="e.g. Hall C"></div>
+<button class="btn" type="button">Add exam</button></form></section><p class="note">Demo data – logic would be added with JavaScript in a later phase.</p>
+</main>
+<!-- Footer (shared on every page) -->
+<footer class="site-footer"><div class="wrap">UniMate – The Smart Assistant for University Life. Static HTML + CSS prototype.</div></footer>
+</body>
+</html>

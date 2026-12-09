@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>To-Do List – UniMate</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Header and navigation (shared on every page) -->
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">UniMate</a>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="dashboard.html">Dashboard</a><a href="schedule.html">Schedule</a><a href="exams.html">Exams</a><a href="tasks.html">Tasks</a><a href="todo.html" class="active" aria-current="page">To-Do</a><a href="gpa.html">GPA</a><a href="reminders.html">Reminders</a><a href="study-tracker.html">Study Tracker</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section class="page-head"><h1>To-Do list</h1><p>Small jobs for today. Tick them off as you go.</p></section>
+<section class="card narrow"><ul class="list todo"><li><input type="checkbox" id="a1" checked><label for="a1">Review tree traversal notes</label></li><li><input type="checkbox" id="a2"><label for="a2">Start ER diagram</label></li><li><input type="checkbox" id="a3"><label for="a3">Email English instructor</label></li><li><input type="checkbox" id="a4"><label for="a4">Solve 5 integration problems</label></li><li><input type="checkbox" id="a5"><label for="a5">Print Databases slides</label></li></ul>
+<form class="form inline" action="#"><div class="form-group"><label for="item">New item</label><input type="text" id="item" name="item" placeholder="Add something to do"></div><button class="btn" type="button">Add item</button></form></section>
+</main>
+<!-- Footer (shared on every page) -->
+<footer class="site-footer"><div class="wrap">The Smart Assistant for University Life.</div></footer>
+</body>
+</html>

@@ -1,0 +1,291 @@
+/* =====================================================
+   UniMate - style.css (beginner version)
+   Colors used:
+   Dark blue  #1f3a5f   Yellow  #e8a33d
+   Light gray #f4f6f9   Red #c0392b  Orange #b9770e  Green #2e7d5b
+   ===================================================== */
+
+/* ---------- 1. General page style ---------- */
+* {
+  box-sizing: border-box;      /* padding does not make boxes bigger */
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #222222;
+  line-height: 1.5;
+}
+
+.wrap {
+  max-width: 1100px;           /* page content is not too wide */
+  margin: 0 auto;              /* center the content */
+  padding: 0 15px;
+}
+
+main.wrap {
+  padding-top: 20px;
+  padding-bottom: 40px;
+}
+
+h1 { font-size: 30px; margin: 0 0 8px 0; }
+h2 { font-size: 20px; margin: 0 0 10px 0; }
+h3 { font-size: 17px; margin: 0 0 5px 0; }
+
+section { margin-bottom: 25px; }
+
+a { color: #1f3a5f; }
+
+label { font-weight: bold; font-size: 14px; }
+
+.muted { color: #666666; font-size: 14px; }   /* small gray text */
+.caption { color: #666666; font-size: 14px; margin-top: 0; }
+.lead { max-width: 600px; }
+
+.note {                                        /* "Demo data" message */
+  font-size: 14px;
+  color: #555555;
+  background-color: #fff8ea;
+  border-left: 4px solid #e8a33d;
+  padding: 6px 12px;
+}
+
+.sr { display: none; }                         /* hidden table title */
+
+/* ---------- 2. Header and navigation ---------- */
+.site-header {
+  background-color: #1f3a5f;
+  position: sticky;            /* stays at the top when scrolling */
+  top: 0;
+}
+
+.bar {
+  display: flex;               /* put logo and menu on one line */
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.logo {
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+nav { display: flex; flex-wrap: wrap; gap: 5px; }
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 5px;
+}
+
+nav a:hover { background-color: #142640; }
+
+nav a.active {                 /* the page you are on */
+  background-color: #e8a33d;
+  color: #222222;
+  font-weight: bold;
+}
+
+/* ---------- 3. Footer ---------- */
+.site-footer {
+  background-color: #142640;
+  color: white;
+  padding: 15px 0;
+  font-size: 14px;
+}
+
+/* ---------- 4. Hero (top box on the home page) ---------- */
+.hero {
+  background-color: #1f3a5f;
+  color: white;
+  padding: 40px 30px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.hero h1 { font-size: 34px; }
+
+/* ---------- 5. Cards (white boxes) ---------- */
+.card {
+  background-color: white;
+  border: 1px solid #d9dfe8;
+  border-radius: 10px;
+  padding: 18px;
+}
+
+a.feature { text-decoration: none; color: #222222; }
+a.feature:hover { border-color: #1f3a5f; }
+a.feature h3 { color: #1f3a5f; }
+a.feature p { margin: 0; color: #666666; }
+
+/* ---------- 6. Grids (put cards side by side) ---------- */
+.grid {
+  display: grid;
+  gap: 15px;
+}
+
+.g3   { grid-template-columns: 1fr 1fr 1fr; }        /* 3 columns */
+.g4   { grid-template-columns: 1fr 1fr 1fr 1fr; }    /* 4 columns */
+.two  { grid-template-columns: 1fr 1fr; }            /* 2 columns */
+.dash { grid-template-columns: 1fr 1fr 1fr; }        /* dashboard: 3 columns */
+.span2 { grid-column: span 2; }                      /* a card that is 2 columns wide */
+
+.narrow { max-width: 600px; }
+
+/* ---------- 7. Buttons ---------- */
+.btn {
+  display: inline-block;
+  background-color: #e8a33d;
+  color: #222222;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 18px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover { background-color: #d4902a; }
+
+/* ---------- 8. Badges and labels ---------- */
+.badge, .tag {
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 10px;
+  border-radius: 20px;
+}
+
+.badge.high   { background-color: #c0392b; }   /* red */
+.badge.medium { background-color: #b9770e; }   /* orange */
+.badge.low    { background-color: #2e7d5b; }   /* green */
+
+.tag.lecture { background-color: #1f3a5f; }
+.tag.exam    { background-color: #c0392b; }
+.tag.task    { background-color: #b9770e; }
+
+.chip {                                         /* "21 days left", "Studied" */
+  background-color: #e8eef7;
+  color: #1f3a5f;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 2px 10px;
+  border-radius: 20px;
+  margin-left: 6px;
+}
+
+.chip.done { background-color: #dff1e8; color: #2e7d5b; }
+.chip.need { background-color: #fbe6d3; color: #c0620e; }
+
+/* ---------- 9. Lists ---------- */
+.list { list-style: none; margin: 0; padding: 0; }
+
+.list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #e3e8ef;
+}
+
+.list .tag { margin-left: 6px; }
+
+/* ---------- 10. Checkboxes (cross out when checked) ---------- */
+.todo input { margin-right: 8px; }
+
+/* When the checkbox is ticked, the label next to it gets a line through it */
+.todo input:checked + label {
+  text-decoration: line-through;
+  color: #888888;
+}
+
+.status { margin-left: 6px; font-size: 13px; color: #666666; }
+
+/* Study tracker: show only one status label at a time */
+.study .chip { display: none; }                          /* hide both first */
+.study input:checked ~ .done { display: inline-block; }  /* ticked: show "Studied" */
+.study input:not(:checked) ~ .need { display: inline-block; }  /* not ticked: show "Needs study" */
+
+.slides { font-size: 13px; margin-left: 6px; }
+
+/* ---------- 11. Progress bar ---------- */
+.progress {
+  background-color: #e3e8ef;
+  height: 12px;
+  border-radius: 20px;
+  margin: 8px 0;
+}
+
+.progress span {
+  display: block;
+  height: 12px;
+  background-color: #1f3a5f;
+  border-radius: 20px;
+}
+
+/* ---------- 12. Tables ---------- */
+.scroll { overflow-x: auto; margin-bottom: 25px; }
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+.table th, .table td {
+  border: 1px solid #d9dfe8;
+  padding: 8px 10px;
+  text-align: left;
+}
+
+.table thead th { background-color: #e8eef7; }
+.table tbody th { background-color: #f0f3f8; }
+.table input, .table select { width: 100%; }
+
+/* ---------- 13. Forms ---------- */
+.form {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  align-items: end;
+}
+
+.form-group { display: flex; flex-direction: column; gap: 4px; }
+
+input[type=text], input[type=date], input[type=time], input[type=number], select {
+  font-size: 15px;
+  padding: 8px;
+  border: 1px solid #aab4c2;
+  border-radius: 5px;
+}
+
+input:focus, select:focus, a:focus, button:focus {
+  outline: 3px solid #e8a33d;                   /* visible focus for keyboard users */
+}
+
+.table + .btn { margin-top: 12px; }
+
+/* ---------- 14. Big numbers and results ---------- */
+.big { font-size: 38px; font-weight: bold; color: #1f3a5f; margin: 0; }
+.big.ok   { color: #2e7d5b; }
+.big.warn { color: #c0620e; }
+
+.formula { background-color: #e8eef7; padding: 10px; border-radius: 5px; font-weight: bold; }
+.result { background-color: #fffaf0; border-color: #e8a33d; }
+
+/* ---------- 15. Expandable sections (study tracker) ---------- */
+details { margin-bottom: 15px; }
+summary { cursor: pointer; }
+
+/* ---------- 16. Small screens (phones and tablets) ---------- */
+@media (max-width: 800px) {
+  .g3, .g4, .dash, .two, .form { grid-template-columns: 1fr; }  /* one column */
+  .span2 { grid-column: auto; }
+  h1 { font-size: 24px; }
+  .hero h1 { font-size: 26px; }
+}
